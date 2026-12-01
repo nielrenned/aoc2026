@@ -1,5 +1,6 @@
 # Ignore AoC Input
 inputs/
+.session-cookie
 
 # Ignore mac stuff
 .DS_Store
