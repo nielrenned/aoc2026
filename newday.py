@@ -1,7 +1,7 @@
 import argparse
 import os
 
-TEMPLATE = """def parse_input(raw_input: str, is_test_input: bool):
+TEMPLATE = """def process_raw_input(raw_input: str, is_test_input: bool):
     input = []
     for line in raw_input.split('\\n'):
         if line == '': continue

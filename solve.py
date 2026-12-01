@@ -2,12 +2,12 @@ import importlib
 import argparse
 
 def main():
-    parser = argparse.ArgumentParser(prog='python solve.py', description='Advent of Code 2025 solutions')
+    parser = argparse.ArgumentParser(prog='python solve.py', description='Advent of Code 2026 solutions')
     parser.add_argument('-d', '--day', type=int, required=False)
     parser.add_argument('-t', '--test', action='store_true')
     args = parser.parse_args()
 
-    days = [args.day] if args.day else range(1, 13)
+    days = [args.day] if args.day else range(1, 26)
 
     print()
     for day_number in days:
@@ -16,7 +16,7 @@ def main():
         except:
             break
         raw_input = load_input(day_number, args.test)
-        input = day.parse_input(raw_input, args.test)
+        input = day.process_raw_input(raw_input, args.test)
         
         print(f'Day {day_number:02}')
         print('------')
@@ -28,9 +28,7 @@ def main():
 
 
 def load_input(day, use_test_input):
-    path = f'inputs/actual/day{day:02}.txt'
-    if use_test_input:
-        path = f'inputs/test/day{day:02}.txt'
+    path = f'inputs/{"actual" if use_test_input else "test"}/day{day:02}.txt'
     with open(path) as f:
         return f.read()
 
