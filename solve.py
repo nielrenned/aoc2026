@@ -14,7 +14,7 @@ def main():
         try:
             day = importlib.import_module(f'solutions.day{day_number:02}')
         except:
-            break
+            continue
         raw_input = load_input(day_number, args.test)
         input = day.process_raw_input(raw_input, args.test)
         
