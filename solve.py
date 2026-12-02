@@ -28,7 +28,7 @@ def main():
 
 
 def load_input(day, use_test_input):
-    path = f'inputs/{"actual" if use_test_input else "test"}/day{day:02}.txt'
+    path = f'inputs/{"test" if use_test_input else "actual"}/day{day:02}.txt'
     with open(path) as f:
         return f.read()
 
