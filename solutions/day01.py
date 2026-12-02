@@ -1,7 +1,7 @@
 from collections import Counter
 
 
-def process_raw_input(raw_input: str, is_test_input: bool):
+def process_raw_input(raw_input: str, _):
     input = []
     for line in raw_input.split('\n'):
         if line == '': continue
