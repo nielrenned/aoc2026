@@ -1,13 +1,11 @@
 from itertools import combinations
 
 
-def process_raw_input(raw_input: str, is_test_input: bool):
-    input = set()
-    for y, line in enumerate(raw_input.strip().split('\n')):
-        for x, c in enumerate(line):
-             if c == '#':
-                  input.add((x, y))
-    return input
+def process_raw_input(raw_input: str, _):
+    return set((x, y) 
+               for y, line in enumerate(raw_input.strip().split('\n'))
+               for x, c in enumerate(line)
+               if c == '#')
 
 
 def part1(input):

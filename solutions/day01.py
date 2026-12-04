@@ -2,11 +2,7 @@ from collections import Counter
 
 
 def process_raw_input(raw_input: str, _):
-    input = []
-    for line in raw_input.split('\n'):
-        if line == '': continue
-        input.append(int(line))
-    return Counter(input).most_common()
+    return Counter(map(int, raw_input.strip().split('\n'))).most_common()
 
 
 def part1(input):
