@@ -3,11 +3,7 @@ import os
 import requests
 
 TEMPLATE = """def process_raw_input(raw_input: str, is_test_input: bool):
-    input = []
-    for line in raw_input.split('\\n'):
-        if line == '': continue
-        input.append(line)
-    return input
+    return raw_input.strip().split('\\n'):
 
 
 def part1(input):
