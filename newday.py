@@ -3,7 +3,7 @@ import os
 import requests
 
 TEMPLATE = """def process_raw_input(raw_input: str, is_test_input: bool):
-    return raw_input.strip().split('\\n'):
+    return raw_input.strip().split('\\n')
 
 
 def part1(input):
